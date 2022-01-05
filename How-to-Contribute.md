@@ -51,7 +51,7 @@ Create a packaged version of the application for the current OS:
 yarn package
 ```
 
-This will produce a directory "out" which contains the built production version of the app.
+This will produce a directory "out" which contains the production build of the app.
 
 ## Run tests
 
@@ -63,7 +63,8 @@ yarn test
 
 ### Visual Regression Tests
 
-First note that the Visual Regression Tests need the Storybook server running.  
+First note that the Visual Regression Tests need the Storybook server running.
+
 Depending on what should be accomplished, one of the following approaches should be taken:
 * If one does not expect any change of the application and just wants to validate that no regression occured, one should first build the Storybook UI (`yarn build-and-serve-storybook`) and then run the Cypress tests in headless mode (`cypress:run`).
 * If one does iterate on the application or on a Cypress test case, one should run the development version of storybook (`yarn storybook`) and run Cypress with its UI (called "headed mode", `yarn cypress:open:update`).  
