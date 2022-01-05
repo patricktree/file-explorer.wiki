@@ -72,5 +72,11 @@ Please note that the actual resolution/pixel-ratio of the development machine mi
 
 ## IDE
 
-The project uses ESLint and Prettier. It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
-Prettier, and the code-style-related ESLint rules, will then automatically format&structure the code on save.
+It is recommended to install plugins for the following libraries/technologies:
+* ESLint
+* Prettier
+* Styled-Components
+* React/JSX
+
+It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
+Prettier, and the ESLint rules related to codestyle, will then automatically format&structure the code on save.
