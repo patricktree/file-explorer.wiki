@@ -70,16 +70,6 @@ Depending on what should be accomplished, one of the following approaches should
 * If one does iterate on the application or on a Cypress test case, one should run the development version of storybook (`yarn storybook`) and run Cypress with its UI (called "headed mode", `yarn cypress:open:update`).  
 Please note that the actual resolution/pixel-ratio of the development machine might produce baseline screenshots which are not compatible with other development machines or the CI/CD. That's why it is recommended to let the headless mode of Cypress (`yarn cypress:run:update`) produce the screenshots which are checked into the repository afterwards (since the headless version has a fixed resolution/pixel-ratio).
 
-```sh
-# either build storybook and serve the static version of storybook (which is faster)...
-yarn build-and-serve-storybook
-# ...or run the development version of storybook (which is a little bit slower, but code changes are immediately reflected)
-yarn storybook
-
-# then, in a separate process, run the Cypress tests
-yarn run cypress:run:update
-```
-
 ## IDE
 
 The project uses ESLint and Prettier. It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
