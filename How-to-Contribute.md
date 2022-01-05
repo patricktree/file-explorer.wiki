@@ -51,6 +51,8 @@ Create a packaged version of the application for the current OS:
 yarn package
 ```
 
+This will produce a directory "out" which contains the built production version of the app.
+
 ## Run tests
 
 ### Unit and Logic Tests
