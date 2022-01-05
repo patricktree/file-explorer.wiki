@@ -23,6 +23,6 @@ E.g., files are actually stored on the disk (hard-drive, SSD, ...). For displayi
 This is why, naturally, all problems related to caching affect the application - e.g., the files can become stale (since they can change on the disk while they are displayed by the application) and mutations *must* happen on the disk (it would not have any effect to just change files in the application but not on the disk).  
 The `global-cache` uses [`react-query`](https://react-query.tanstack.com/) to interact with external state.
 * `global-state`: State of the application used throughout the entire app. It is implemented using [`@reduxjs/toolkit`](https://redux-toolkit.js.org/).
-- `operations`; This folder contains stateless business logic. It makes use of `platform` modules, the `global-cache`, and the `global-state`.
-- `ui`: The UI of the application. It is implemented using [React](https://reactjs.org/).
-- `static`: Static assets.
+* `operations`; This folder contains stateless business logic. It makes use of `platform` modules, the `global-cache`, and the `global-state`.
+* `ui`: The UI of the application. It is implemented using [React](https://reactjs.org/).
+* `static`: Static assets.
