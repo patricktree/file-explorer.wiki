@@ -26,7 +26,7 @@ This project uses 3 types of tests. Tests are always colocated with the code the
   * Example: [pkerschbaum/file-explorer/src/ui/actions-bar/ActionsBar.logic.spec.ts#L14-L39](https://github.com/pkerschbaum/file-explorer/blob/28c244fec32c7e8672c96376d00ed17c06db6002/src/ui/actions-bar/ActionsBar.logic.spec.ts#L14-L39)
   * Implementation: [Jest](https://github.com/facebook/jest) (with environment `"jsdom"`) is used for these kind of tests.
 * **Visual Regression Tests:** 
-  * Given the _full application (or parts of the application)_ rendered in a real browser _in some specific state_, assert _the actual UI via visual regression assertions_. Optionally, perform actions like the user would and add additional visual regression assertions.
+  * Given the _full application (or parts of the application)_ rendered in a real browser _in some specific state_, assert _the actual UI via visual regression assertions_. Optionally, perform actions like the user would and add additional visual regression assertions. These tests can propably be put into the category "integration tests", since they assemble the full application and do not reach into implementation details.
   * File extension: `.visual.spec.ts`
   * Advantages:
     * is the setup most similar to the real application built on electron
