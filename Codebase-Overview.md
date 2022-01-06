@@ -26,3 +26,5 @@ The `global-cache` uses [`react-query`](https://react-query.tanstack.com/) to in
 * `operations`; This folder contains stateless business logic. It makes use of `platform` modules, the `global-cache`, and the `global-state`.
 * `ui`: The UI of the application. It is implemented using [React](https://reactjs.org/).
 * `static`: Static assets.
+
+<img src="https://github.com/pkerschbaum/file-explorer/blob/main/docs/20220106-code-organization-diagram.png" alt="code organization diagram" width="600" style="display: block" />
