@@ -1,4 +1,6 @@
-## Operating system
+## Development Machine
+
+### Operating system
 
 All of the options below should work:
 
@@ -7,7 +9,7 @@ All of the options below should work:
 * Mac OS (with or without Apple Silicon CPU)
 * WSL2 Ubuntu (with [WSLg support](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps)) 
 
-## Prerequisites
+### Prerequisites
 
 Follow the "Prerequisites" installation guide of [microsoft/vscode/wiki/How-to-Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites).  
 The NodeJS version currently needed for this project is stored in [pkerschbaum/file-explorer/blob/main/.nvmrc](https://github.com/pkerschbaum/file-explorer/blob/main/.nvmrc). It is recommended to use [nvm](https://github.com/nvm-sh/nvm) and run `nvm use`, this will automatically switch to the NodeJS version mentioned in `.nvmrc`.
