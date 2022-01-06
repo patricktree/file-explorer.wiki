@@ -11,7 +11,7 @@ Code of this folder might reach into `src` and `test`.
 Code of this folder might reach into `src`, `storybook` and `test`.
 * `scripts`: a bunch of TS/JS scripts used by package.json scripts, related to tooling.
 
-## Source Code Organization (`src`)
+## Source Code Organization (Folder `src`)
 
 * `base`: *Domain-free* utilities used throughout the application. Domain-free means that none of the code located in this folder should refer to the file explorer project.
 * `domain`: *Domain-specific* stuff used throughout the application.
