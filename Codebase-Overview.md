@@ -28,3 +28,5 @@ The `global-cache` uses [`react-query`](https://react-query.tanstack.com/) to in
 * `static`: Static assets.
 
 <img src="https://github.com/pkerschbaum/file-explorer/blob/main/docs/20220106-code-organization-diagram.png" alt="code organization diagram" width="600" style="display: block" />
+
+[Source (excalidraw.com)](https://excalidraw.com/#json=KBXHVDrPr_ACkBgzcdZAZ,_KAcfAKOvBurJgGQl49c5A)
