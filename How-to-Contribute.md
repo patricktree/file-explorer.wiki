@@ -1,3 +1,9 @@
+## Get familiar with the codebase and architecture
+
+Read the wiki pages
+* [Codebase Overview](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Overview)
+* [Codebase Principles and Styleguide](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Principles-and-Styleguide)
+
 ## Development Machine
 
 ### Operating System
