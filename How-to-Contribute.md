@@ -1,6 +1,6 @@
 ## Development Machine
 
-### Operating system
+### Operating System
 
 All of the options below should work:
 
