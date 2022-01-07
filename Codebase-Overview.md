@@ -7,7 +7,7 @@ This section will give you an overview of the codebase organization, its convent
 Code of this folder might reach into `src`.
 * `storybook`: Storybook configuration and some code that sets up the platform modules so that the application can run in the browser.  
 Code of this folder might reach into `src` and `test`.
-* `cypress`: Cypress configuration for Visual Regression Tests (see [Testing](https://github.com/pkerschbaum/file-explorer/wiki/Testing)).  
+* `playwright`: Some utils for Logic and Visual Regression Tests executed by Playwright (see [Testing](https://github.com/pkerschbaum/file-explorer/wiki/Testing)).  
 Code of this folder might reach into `src`, `storybook` and `test`.
 * `scripts`: a bunch of TS/JS scripts used by package.json scripts, related to tooling.
 
