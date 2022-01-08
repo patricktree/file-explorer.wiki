@@ -3,6 +3,7 @@
 Read the wiki pages
 * [Codebase Overview](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Overview)
 * [Codebase Principles and Styleguide](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Principles-and-Styleguide)
+* [Architecture and Libraries](https://github.com/pkerschbaum/file-explorer/wiki/Architecture-and-Libraries)
 
 ## Development Machine
 
