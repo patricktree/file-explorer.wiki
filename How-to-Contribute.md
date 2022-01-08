@@ -96,3 +96,12 @@ Depending on what should be accomplished, one of the following approaches should
 * If one does not expect any change of the application and just wants to validate that no regression occured, one should first build the Storybook UI (`yarn build-and-serve-storybook`) and then run all Playwright tests in headless mode (`test:pw`).
 * If one does iterate on the application or on a Playwright test case, one should run the development version of storybook (`yarn storybook`), focus on the specific test case (via [`test.only`](https://playwright.dev/docs/test-annotations#focus-a-test)) and run the test with "`update-snapshots`" activated (`yarn test:pw:update`).  
 Please note that the actual resolution/pixel-ratio of the development machine might produce baseline screenshots which are not compatible with other development machines or the CI/CD. That's why it is recommended to let the headless mode of Playwright produce the screenshots which are checked into the repository afterwards (since the headless version has a fixed resolution/pixel-ratio).
+
+## Sending a Pull Request
+
+Make sure the following is true:
+
+* No linting errors or warnings (`yarn lint`)
+* Code is formatted (`yarn format`)
+* Unit Tests do not fail (`yarn test:unit`)
+* Logic and Visual Regression Tests do not fail (`yarn build-and-serve-storybook` && `yarn test:pw`)
