@@ -14,7 +14,18 @@ All of the options below should work:
 * Windows
 * Ubuntu
 * Mac OS (with or without Apple Silicon CPU)
-* WSL2 Ubuntu (with [WSLg support](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps)) 
+* WSL2 Ubuntu (with [WSLg support](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps))
+
+### IDE
+
+It is recommended to install plugins for the following libraries/technologies:
+* ESLint
+* Prettier
+* Styled-Components
+* React/JSX
+
+It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
+Prettier, and the ESLint rules related to codestyle, will then automatically format&structure the code on save.
 
 ### Prerequisites
 
@@ -85,14 +96,3 @@ Depending on what should be accomplished, one of the following approaches should
 * If one does not expect any change of the application and just wants to validate that no regression occured, one should first build the Storybook UI (`yarn build-and-serve-storybook`) and then run all Playwright tests in headless mode (`test:pw`).
 * If one does iterate on the application or on a Playwright test case, one should run the development version of storybook (`yarn storybook`), focus on the specific test case (via [`test.only`](https://playwright.dev/docs/test-annotations#focus-a-test)) and run the test with "`update-snapshots`" activated (`yarn test:pw:update`).  
 Please note that the actual resolution/pixel-ratio of the development machine might produce baseline screenshots which are not compatible with other development machines or the CI/CD. That's why it is recommended to let the headless mode of Playwright produce the screenshots which are checked into the repository afterwards (since the headless version has a fixed resolution/pixel-ratio).
-
-## IDE
-
-It is recommended to install plugins for the following libraries/technologies:
-* ESLint
-* Prettier
-* Styled-Components
-* React/JSX
-
-It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
-Prettier, and the ESLint rules related to codestyle, will then automatically format&structure the code on save.
