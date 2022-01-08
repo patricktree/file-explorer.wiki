@@ -16,6 +16,13 @@ All of the options below should work:
 * Mac OS (with or without Apple Silicon CPU)
 * WSL2 Ubuntu (with [WSLg support](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps))
 
+### Prerequisites
+
+Follow the "Prerequisites" installation guide of [microsoft/vscode/wiki/How-to-Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites).
+
+For the NodeJS version to use, please refer to the file [.nvmrc](https://github.com/pkerschbaum/file-explorer/blob/main/.nvmrc) file of this project. This is the version of NodeJS the project should be developed with.  
+It is recommended to use [nvm](https://github.com/nvm-sh/nvm) and run `nvm use`, this will automatically switch to the NodeJS version mentioned in `.nvmrc`.
+
 ### IDE
 
 It is recommended to install plugins for the following libraries/technologies:
@@ -26,13 +33,6 @@ It is recommended to install plugins for the following libraries/technologies:
 
 It is recommended to enable ESLint autofix and Prettier format "on save" for the IDE in use.  
 Prettier, and the ESLint rules related to codestyle, will then automatically format&structure the code on save.
-
-### Prerequisites
-
-Follow the "Prerequisites" installation guide of [microsoft/vscode/wiki/How-to-Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites).
-
-For the NodeJS version to use, please refer to the file [.nvmrc](https://github.com/pkerschbaum/file-explorer/blob/main/.nvmrc) file of this project. This is the version of NodeJS the project should be developed with.  
-It is recommended to use [nvm](https://github.com/nvm-sh/nvm) and run `nvm use`, this will automatically switch to the NodeJS version mentioned in `.nvmrc`.
 
 ## Setup, Run, Build
 
