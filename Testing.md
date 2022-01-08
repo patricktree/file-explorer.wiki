@@ -1,3 +1,5 @@
+## Types of tests
+
 This project uses 3 types of tests. Tests are always colocated with the code they test.
 
 * **Unit Tests:** 
@@ -36,8 +38,14 @@ This project uses 3 types of tests. Tests are always colocated with the code the
 Second, the resolution/pixel-ratio of the system the baseline screenshots - those checked into the repository - were taken on might diverge from the resolution/pixel-ratio of the system the tests are re-executed on (however, this should be no problem when using the headless execution mode, since the resolution/pixel-ratio is then locked)
   * Example: [pkerschbaum/file-explorer/src/ui/shell/Shell.visual.spec.ts#L15-L27](https://github.com/pkerschbaum/file-explorer/blob/13ffe94bbadcd52474ac50a1bfef05d2e7d2400c/src/ui/shell/Shell.visual.spec.ts#L15-L27)
 
+## Technologies we use
+
 For Unit Tests, [Jest](https://github.com/facebook/jest) is used.
 
 For both Logic Tests and Visual Regression Tests, the UI is assembled using [Storybook](https://storybook.js.org/). [Playwright](https://playwright.dev/) then visits the stories of Storybook with the Chrome browser and executes visual regression assertions.  
 Storybook renders the application (or parts of the application) on a synthetic "fake" platform. I.e. all the platform modules (file system, persistent storage, ...) are replaced by fake implementations. Each of those implementations provide the full API of the platform module it implements.  
 E.g., the fake file system is a in-memory file system implementation.
+
+## Guiding Principles
+
+* Follow the [Guiding Principles](https://testing-library.com/docs/guiding-principles/) and the [priority of queries](https://testing-library.com/docs/queries/about/#priority) of @testing-library.
