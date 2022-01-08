@@ -5,7 +5,7 @@ Read the wiki pages
 * [Codebase Principles and Styleguide](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Principles-and-Styleguide)
 * [Architecture and Libraries](https://github.com/pkerschbaum/file-explorer/wiki/Architecture-and-Libraries)
 
-## Development Machine
+## Development Environment
 
 ### Operating System
 
