@@ -53,7 +53,8 @@ yarn start
 
 Electron applications have 2 processes (some have even more!): the "main" process and the "renderer" process. You can read more about that in the [section "Process Model" of the Electron documentation](https://www.electronjs.org/docs/latest/tutorial/process-model).  
 One thing you should know is that the watcher of `yarn start` does only reload _the renderer process_ on file changes. So if you are working on stuff happening in the main process (should be the exception, e.g. window handling or some IPC handler), then you can type `rs` in the terminal you started `yarn start` in.  
-This reloads the entire application.
+This reloads the entire application.  
+Furthermore, you can reload just the UI using the shortcut `CTRL+SHIFT+R`.
 
 Instead of running the Electron application, Storybook can be used for development.  
 This is useful for two reasons:
