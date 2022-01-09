@@ -67,7 +67,7 @@ yarn storybook
 For fast feedback while doing large-scaled code changes (e.g. refactoring), you might want to not run the Electron app or Storybook but instead run the TypeScript compilation watcher only:
 
 ```sh
-yarn tsc-watch
+yarn compile:watch
 ```
 
 ### Build
@@ -101,6 +101,7 @@ Please note that the actual resolution/pixel-ratio of the development machine mi
 
 Make sure the following is true:
 
+* No compilation errors (`yarn compile`)
 * No linting errors or warnings (`yarn lint`)
 * Code is formatted (`yarn format`)
 * Unit Tests do not fail (`yarn test:unit`)
