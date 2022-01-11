@@ -34,8 +34,7 @@ This project uses 3 types of tests. Tests are always colocated with the code the
   * Disadvantages:
     * slower compared to Unit Tests
     * in case of a test execution failure, finding the root cause might take more effort compared to Unit Tests
-    * Visual Regression Tests have some flakiness for two reasons. First, there can be small rendering differences between multiple test runs, e.g. the headings of process cards might move a little bit up and down between test runs (the underlying issue of this is unknown to @pkerschbaum).  
-Second, the resolution/pixel-ratio of the system the baseline screenshots - those checked into the repository - were taken on might diverge from the resolution/pixel-ratio of the system the tests are re-executed on (however, this should be no problem when using the headless execution mode, since the resolution/pixel-ratio is then locked)
+    * it is difficult to develop Visual Regression Tests which do not suffer from any flakiness. There are many reasons why a newly taken screenshot might differ from the baseline screenshot: Animations did not finish in time; a caret might blink inside of a focused textfield; the UI might show data based on the current time; the Browser might need some time to compute a change (e.g. some CSS Variable changes take time to propagate through the DOM); different machines and machine configurations produce different rendering results.
   * Example: [file-explorer/src/ui/shell/Shell.visual.spec.ts#L15-L27](https://github.com/pkerschbaum/file-explorer/blob/13ffe94bbadcd52474ac50a1bfef05d2e7d2400c/src/ui/shell/Shell.visual.spec.ts#L15-L27)
 
 ## Technologies we use
