@@ -22,12 +22,12 @@ It is better to use [`tiny-invariant`](https://www.npmjs.com/package/tiny-invari
 
 ## Code layering
 
-This project enforces code "layers" via the ESLint plugin [`@pkerschbaum/eslint-plugin-code-import-patterns`](https://www.npmjs.com/package/@pkerschbaum/eslint-plugin-code-import-patterns). See [file-explorer/.eslintrc.js#L107-L266](https://github.com/pkerschbaum/file-explorer/blob/43a9b39d22ce801299a318ca387e2dbec461d636/.eslintrc.js#L107-L266).  
+This project enforces code "layers" via the ESLint plugin [`eslint-plugin-code-import-patterns`](https://www.npmjs.com/package/eslint-plugin-code-import-patterns). See [file-explorer/.eslintrc.js#L107-L266](https://github.com/pkerschbaum/file-explorer/blob/43a9b39d22ce801299a318ca387e2dbec461d636/.eslintrc.js#L107-L266).  
 For example, no UI code should import icons from [@mui/icons-material](https://mui.com/components/material-icons/) (the icon library used for this project) directly; instead, they should be imported from [file-explorer/src/ui/components-library/icons.tsx](https://github.com/pkerschbaum/file-explorer/blob/43a9b39d22ce801299a318ca387e2dbec461d636/src/ui/components-library/icons.tsx) because this file will normalizes the font size of all icons and also, replacing all icons in the application is easier if one file defines all icons.
 
 This approach was inspired by the VS Code OSS project which applies a very similar strategy, see [vscode/.eslintrc.json#L67](https://github.com/microsoft/vscode/blob/e2c0dc0eb2bd28d441b21e1f7ff43a4eb803f01f/.eslintrc.json#L67).
 
 ## Conservative addition of new JS modules
 
-The ESLint rule [`@pkerschbaum/eslint-plugin-code-import-patterns`](https://www.npmjs.com/package/@pkerschbaum/eslint-plugin-code-import-patterns) not only enforces certain code layers but also does not allow to import any JS module (i.e. NPM package, node module) if not allowed by the ESLint configuration.  
+The ESLint rule [`eslint-plugin-code-import-patterns`](https://www.npmjs.com/package/eslint-plugin-code-import-patterns) not only enforces certain code layers but also does not allow to import any JS module (i.e. NPM package, node module) if not allowed by the ESLint configuration.  
 This approach forces the maintainers to think explicitly about where a new JS module is intended to be used. For example, NodeJS- and Electron-based JS modules should _only_ be used in the `platform` modules, because they must be encapsulated in order to allow the file explorer to run in different environments (e.g. Storybook; see also [Codebase Overview#source-code-organization-folder-src](https://github.com/pkerschbaum/file-explorer/wiki/Codebase-Overview#source-code-organization-folder-src)). Likewise, JS packages that depend on browser APIs should only be used in the `ui` folder.
