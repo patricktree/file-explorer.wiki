@@ -26,12 +26,17 @@ If any transformation must be applied to the selected state, this must be done _
 There are many instances of state in the application which should be made available to _a subtree_ of the React application. This is referred to as "shared state".  
 It is implemented with an approach very similar to RTK, using [Immer](https://github.com/immerjs/immer) and [use-context-selector](https://github.com/dai-shi/use-context-selector). See e.g. [CwdSegmentState.context.tsx](https://github.com/pkerschbaum/file-explorer/blob/d074d77a2570e85942480f9eff7359a1a6cf43d7/src/ui/cwd-segment-context/CwdSegmentState.context.tsx).
 
-## File System Access
+## File System Operations
 
 This project does not use the NodeJS `fs` module directly to perform file system operations. Instead, it uses the same basis as [microsoft/vscode](https://github.com/microsoft/vscode) does.  
 They built an abstraction on top of the NodeJS `fs` module using URIs (like `file:///home/userdirectory/myfile.txt`) and a `FileService` which has a nice API. Maybe even more important is that this abstraction handles some nasty edge cases on specific platforms (see e.g. [microsoft/vscode/src/vs/platform/files/node/diskFileSystemProvider.ts#L310-L325](https://github.com/microsoft/vscode/blob/c393048b98a11880ccd54a8964a449a6cc6508bd/src/vs/platform/files/node/diskFileSystemProvider.ts#L310-L325)).
 
 Reusing the basis of [microsoft/vscode](https://github.com/microsoft/vscode) is enabled by the module [@pkerschbaum/code-oss-file-service](https://www.npmjs.com/package/@pkerschbaum/code-oss-file-service). That module contains all file-system-related things extracted from [microsoft/vscode](https://github.com/microsoft/vscode) and is updated at times from upstream - gaining all new features and bug fixes done by [microsoft/vscode](https://github.com/microsoft/vscode)!
+
+## File Icons
+
+Similar to the File System Operations, this project reuses the file icons logic from [microsoft/vscode](https://github.com/microsoft/vscode). This is enabled by the module [@pkerschbaum/code-oss-file-icon-theme](https://www.npmjs.com/package/@pkerschbaum/code-oss-file-icon-theme).  
+Thus, this file explorer benefits from the huge file icon theme ecosystem evolving around VS Code: one can just download _any_ VS Code file icon theme and extract it into the folder [file-explorer/src/static/icon-theme](https://github.com/pkerschbaum/file-explorer/tree/076c16d3f718f36458487d9695d3580ae916d6eb/src/static/icon-theme); then, it must be added to the list of available themes here: [file-explorer/src/domain/constants.ts](https://github.com/pkerschbaum/file-explorer/blob/076c16d3f718f36458487d9695d3580ae916d6eb/src/domain/constants.ts).
 
 ## Libraries & Tools we use
 
