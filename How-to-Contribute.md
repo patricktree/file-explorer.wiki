@@ -107,4 +107,4 @@ Make sure the following is true:
 * No linting errors or warnings (`yarn lint`)
 * Code is formatted (`yarn format`)
 * Unit Tests do not fail (`yarn test:unit`)
-* Logic and Visual Regression Tests do not fail (`yarn build-and-serve-storybook` && `yarn test:pw-docker`)
+* Logic and Visual Regression Tests do not fail (`yarn build-and-serve-storybook && yarn test:pw-docker`)
