@@ -55,4 +55,4 @@ Flakiness of the Visual Regression Tests is reduced by applying the following me
 
 ## Guiding Principles
 
-* Follow the [Guiding Principles](https://testing-library.com/docs/guiding-principles/) and the [priority of queries](https://testing-library.com/docs/queries/about/#priority) of @testing-library.
+* We use the libraries of [testing-library](https://testing-library.com) heavily to interact with the application. Read their [introduction](https://testing-library.com/docs/) and follow the [priority of queries](https://testing-library.com/docs/queries/about/#priority).
