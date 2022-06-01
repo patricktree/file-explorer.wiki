@@ -40,7 +40,7 @@ Prettier, and the ESLint rules related to codestyle, will then automatically for
 ### Setup
 
 ```sh
-yarn
+pnpm install
 ```
 
 ### Run
