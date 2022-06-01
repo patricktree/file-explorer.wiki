@@ -22,6 +22,13 @@ All of the options below should work:
 * Follow the "Prerequisites" installation guide of [microsoft/vscode/wiki/How-to-Contribute#prerequisites](https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites).
   * For the NodeJS version to use, please refer to the file [.nvmrc](https://github.com/pkerschbaum/file-explorer/blob/main/.nvmrc) file of this project. This is the version of NodeJS the project should be developed with.  
 It is recommended to use [nvm](https://github.com/nvm-sh/nvm) and run `nvm use`, this will automatically switch to the NodeJS version mentioned in `.nvmrc`.
+* This monorepo uses [`pnpm`](https://pnpm.io/) as package manager.  
+  For installation instructions see [pnpm.io/installation](https://pnpm.io/installation); it should boil down to this command:
+
+  ```sh
+  npm i -g pnpm
+  ```
+
 * Docker and Docker-Compose are required in order to run the Visual Regression Tests. See [code.visualstudio.com/docs/remote/containers#_system-requirements](https://code.visualstudio.com/docs/remote/containers#_system-requirements) for a list of options you can choose from.
 
 ### IDE
